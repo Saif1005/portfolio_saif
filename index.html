@@ -1,663 +1,767 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Saif Akkari — AI Deployment Strategist. Expert MLOps, déploiement cloud de systèmes multi-agents (MAS), CI/CD AWS et automatisation industrielle.">
+  <title>Saif Akkari — AI Engineer · ML Engineer · Data Scientist</title>
+  <meta name="description" content="Saif Akkari, AI Engineer, ML Engineer and Data Scientist. LLMs, RAG, LangGraph multi-agent systems, machine learning and production deployment (FastAPI, Docker, CI/CD, AWS).">
   <meta name="author" content="Saif Akkari">
-  <meta property="og:title" content="Saif Akkari | AI Deployment Strategist">
-  <meta property="og:description" content="Spécialiste en Agentic AI, MAS et automatisation industrielle.">
+  <meta name="theme-color" content="#07080b">
+  <link rel="canonical" href="https://saif1005.github.io/portfolio_saif/">
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Saif Akkari — AI Engineer · ML Engineer · Data Scientist">
+  <meta property="og:description" content="LLMs, RAG, multi-agent systems, machine learning and MLOps: from raw data to models in production.">
+  <meta property="og:url" content="https://saif1005.github.io/portfolio_saif/">
   <meta property="og:image" content="https://saif1005.github.io/portfolio_saif/saif_photo.jpg">
-  <title>Saif Akkari | AI Deployment Strategist</title>
-  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+  <meta name="twitter:card" content="summary_large_image">
+
   <script>document.documentElement.classList.add('js');</script>
   <style>
-    body{margin:0;background:#050810;color:#f0f4f8;font-family:system-ui,sans-serif}
-    .js .reveal{opacity:0;transform:translateY(20px)}
-    .js .reveal.visible{opacity:1;transform:none}
+    html{background:#07080b;color:#eceef3}
+    .js .reveal{opacity:0;transform:translateY(16px)}
+    .js .reveal.is-visible{opacity:1;transform:none}
   </style>
+  <noscript><style>.js .reveal{opacity:1;transform:none}</style></noscript>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./css/styles.css">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='40' fill='none' stroke='%2300e5c7' stroke-width='8'/><circle cx='50' cy='50' r='12' fill='%2300e5c7'/></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2307080b'/><rect x='1.5' y='1.5' width='61' height='61' rx='12.5' fill='none' stroke='%237c9cff' stroke-opacity='.5' stroke-width='3'/><text x='32' y='41' font-family='Arial,Helvetica,sans-serif' font-size='24' font-weight='700' fill='%23eceef3' text-anchor='middle'>SA</text></svg>">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Saif Akkari",
+    "jobTitle": "AI Engineer · ML Engineer · Data Scientist",
+    "url": "https://saif1005.github.io/portfolio_saif/",
+    "image": "https://saif1005.github.io/portfolio_saif/saif_photo.jpg",
+    "email": "mailto:saifakkari.sa@gmail.com",
+    "alumniOf": "ISIMM — Higher Institute of Computer Science and Mathematics of Monastir",
+    "knowsAbout": ["Large Language Models", "RAG", "LangGraph", "Multi-agent systems", "Machine Learning", "MLOps", "Data Science", "FastAPI", "Docker", "AWS"],
+    "sameAs": ["https://github.com/Saif1005", "https://www.linkedin.com/in/akkari-saif-3b8811238/"]
+  }
+  </script>
 </head>
 <body>
-  <div class="noise" aria-hidden="true"></div>
-  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <nav class="nav" id="nav">
-    <div class="nav__inner">
-      <a href="#hero" class="nav__logo">
-        <span class="nav__logo-mark"></span>
-        <span>Saif<span class="accent">.</span></span>
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="brand" aria-label="Saif Akkari — home">
+        <span class="brand__mark">SA</span>
+        <span class="brand__name">Saif Akkari</span>
       </a>
-      <ul class="nav__links">
-        <li><a href="#about" data-nav>Profil</a></li>
-        <li><a href="#deployment" data-nav>Déploiement</a></li>
-        <li><a href="#skills" data-nav>Compétences</a></li>
-        <li><a href="#experience" data-nav>Expérience</a></li>
-        <li><a href="#projects" data-nav>Projets</a></li>
-        <li><a href="#contact" class="nav__cta" data-nav>Contact</a></li>
-      </ul>
-      <button class="nav__toggle" id="navToggle" aria-label="Menu">
-        <span></span><span></span>
-      </button>
-    </div>
-  </nav>
 
-  <main>
-  <!-- HERO -->
-  <section class="hero" id="hero">
-    <canvas id="neuralCanvas" class="hero__canvas" aria-hidden="true"></canvas>
-    <div class="hero__orb hero__orb--1" aria-hidden="true"></div>
-    <div class="hero__orb hero__orb--2" aria-hidden="true"></div>
+      <nav class="nav__menu" id="navMenu" aria-label="Main navigation">
+        <a href="#expertise" data-nav>Expertise</a>
+        <a href="#experience" data-nav>Experience</a>
+        <a href="#projects" data-nav>Projects</a>
+        <a href="#method" data-nav>Method</a>
+        <a href="#stack" data-nav>Stack</a>
+        <a href="#contact" data-nav>Contact</a>
+        <a href="CV_Saif_Akkari.pdf" class="btn btn--sm btn--light nav__cv-mobile" download>Download resume</a>
+      </nav>
 
-    <div class="container hero__layout">
-      <div class="hero__content">
-        <div class="hero__status reveal">
-          <span class="hero__dot"></span>
-          <span>Open to opportunities</span>
-        </div>
-
-        <h1 class="hero__title reveal">
-          <span class="hero__line">Saif</span>
-          <span class="hero__line hero__line--accent">Akkari</span>
-        </h1>
-
-        <p class="hero__role reveal">
-          <span id="typedRole"></span><span class="cursor-blink">_</span>
-        </p>
-
-        <p class="hero__desc reveal">
-          Je conçois et <strong>déploie</strong> des architectures d'<strong>IA agentique</strong> et des
-          <strong>systèmes multi-agents sur le cloud</strong> — du prototype à la production via
-          pipelines MLOps, CI/CD et infrastructure AWS.
-        </p>
-
-        <div class="hero__value reveal">
-          <span class="hero__value-tag">Différenciateur marché</span>
-          <p>Research → Build → <strong>Deploy</strong> → Production. Peu de profils IA maîtrisent le déploiement cloud des MAS.</p>
-        </div>
-
-        <div class="hero__actions reveal">
-          <a href="#deployment" class="btn btn--primary">
-            <span>Expertise Déploiement</span>
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
-          <a href="laste_version_resume_pro-1-1.pdf" class="btn btn--outline" download>CV PDF</a>
-        </div>
-
-        <div class="hero__social reveal">
-          <a href="https://github.com/Saif1005" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-          </a>
-          <a href="https://www.linkedin.com/in/akkari-saif-3b8811238/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 114.126 0 2.063 2.063 0 01-2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-          </a>
-          <a href="mailto:saifakkari.sa@gmail.com" aria-label="Email">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
-          </a>
-        </div>
-      </div>
-
-      <div class="hero__visual reveal">
-        <div class="hero__photo-wrap">
-          <div class="hero__photo-ring" aria-hidden="true"></div>
-          <div class="hero__photo-frame" data-tilt>
-            <div class="hero__photo-glow" aria-hidden="true"></div>
-            <img
-              src="./saif_photo.jpg"
-              alt="Saif Akkari — AI Deployment Strategist & Data Scientist"
-              class="hero__photo"
-              width="320"
-              height="320"
-              loading="eager"
-            >
-          </div>
-          <span class="hero__photo-badge">AI Deployment Strategist</span>
-        </div>
-        <div class="hero__panel-inner">
-          <div class="metric">
-            <span class="metric__val" data-count="3">0</span><span class="metric__plus">+</span>
-            <span class="metric__lbl">Missions</span>
-          </div>
-          <div class="metric">
-            <span class="metric__val">MAS</span>
-            <span class="metric__lbl">Expertise</span>
-          </div>
-          <div class="metric">
-            <span class="metric__val">Cloud</span>
-            <span class="metric__lbl">MAS Deploy</span>
-          </div>
-          <div class="hero__code">
-            <code>
-              <span class="code-kw">class</span> <span class="code-type">AgentOrchestrator</span>:<br>
-              &nbsp;&nbsp;<span class="code-kw">def</span> deploy(<span class="code-var">self</span>, erp):<br>
-              &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-kw">return</span> <span class="code-fn">MAS</span>(agents=<span class="code-str">"industrial"</span>)
-            </code>
-          </div>
-        </div>
+      <div class="nav__actions">
+        <a href="CV_Saif_Akkari.pdf" class="btn btn--sm btn--light" download>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+          Resume
+        </a>
+        <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+          <span></span><span></span>
+        </button>
       </div>
     </div>
-  </section>
+  </header>
 
-  <!-- MARQUEE -->
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee__track">
-      <span>GitHub Actions</span><span class="marquee__dot">◆</span>
-      <span>AWS EC2</span><span class="marquee__dot">◆</span>
-      <span>Docker</span><span class="marquee__dot">◆</span>
-      <span>CI/CD</span><span class="marquee__dot">◆</span>
-      <span>GHCR</span><span class="marquee__dot">◆</span>
-      <span>Cloud MAS</span><span class="marquee__dot">◆</span>
-      <span>Multi-Agent Systems</span><span class="marquee__dot">◆</span>
-      <span>Agentic AI</span><span class="marquee__dot">◆</span>
-      <span>RAG Multimodal</span><span class="marquee__dot">◆</span>
-      <span>MLOps</span><span class="marquee__dot">◆</span>
-      <span>ERP Integration</span><span class="marquee__dot">◆</span>
-      <span>Federated Learning</span><span class="marquee__dot">◆</span>
-      <span>LLaMA 2</span><span class="marquee__dot">◆</span>
-      <span>Python</span><span class="marquee__dot">◆</span>
-      <span>GitHub Actions</span><span class="marquee__dot">◆</span>
-      <span>AWS EC2</span><span class="marquee__dot">◆</span>
-      <span>Docker</span><span class="marquee__dot">◆</span>
-      <span>CI/CD</span><span class="marquee__dot">◆</span>
-      <span>GHCR</span><span class="marquee__dot">◆</span>
-      <span>Cloud MAS</span><span class="marquee__dot">◆</span>
-      <span>Multi-Agent Systems</span><span class="marquee__dot">◆</span>
-      <span>Agentic AI</span><span class="marquee__dot">◆</span>
-      <span>RAG Multimodal</span><span class="marquee__dot">◆</span>
-      <span>MLOps</span><span class="marquee__dot">◆</span>
-      <span>ERP Integration</span><span class="marquee__dot">◆</span>
-      <span>Federated Learning</span><span class="marquee__dot">◆</span>
-      <span>LLaMA 2</span><span class="marquee__dot">◆</span>
-      <span>Python</span><span class="marquee__dot">◆</span>
-    </div>
-  </div>
+  <main id="main">
 
-  <!-- ABOUT -->
-  <section class="section" id="about">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="section-num">01</span>
-        <div>
-          <p class="section-eyebrow">Profil</p>
-          <h2 class="section-title">Bridging legacy<br><em>to intelligence</em></h2>
-        </div>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__grid"></div>
+        <div class="hero__glow"></div>
       </div>
 
-      <div class="about-grid">
-        <div class="about-intro reveal">
-          <img
-            src="./saif_photo.jpg"
-            alt="Saif Akkari"
-            class="about-avatar"
-            width="120"
-            height="120"
-            loading="lazy"
-          >
-          <div class="about-text">
-          <p class="about-lead">
-            <strong>AI Deployment Strategist</strong> & <strong>Data Scientist</strong>
-            spécialisé dans l'intelligence industrielle.
-          </p>
-          <p>
-            Expert en <strong>Systèmes Multi-Agents Centralisés (MAS)</strong> intégrés aux couches ERP.
-            Je transforme les systèmes industriels legacy en écosystèmes intelligents capables de
-            décisions autonomes en temps réel.
-          </p>
-          <p>
-            De la recherche académique au <strong>déploiement cloud en production</strong> — je maîtrise
-            l'ensemble de la chaîne : modélisation, containerisation, CI/CD et infrastructure scalable.
-            Une compétence rare qui fait la différence sur le marché de l'emploi IA.
-          </p>
-          </div>
-        </div>
+      <div class="container hero__layout">
+        <div class="hero__content">
+          <a href="#contact" class="status reveal">
+            <span class="status__dot" aria-hidden="true"></span>
+            Open to new opportunities
+          </a>
 
-        <div class="about-cards">
-          <div class="bento-card bento-card--accent reveal" data-tilt>
-            <span class="bento-card__label">01</span>
-            <h3>MLOps & Cloud</h3>
-            <p>CI/CD · AWS EC2 · Docker · GHCR</p>
-          </div>
-          <div class="bento-card reveal" data-tilt>
-            <span class="bento-card__label">02</span>
-            <h3>M.S. Data Science</h3>
-            <p>ISIMM — Monastir</p>
-          </div>
-          <div class="bento-card reveal" data-tilt>
-            <span class="bento-card__label">03</span>
-            <h3>Ar · Fr · En</h3>
-            <p>Arabe natif, Français courant, Anglais pro</p>
-          </div>
-          <div class="bento-card reveal" data-tilt>
-            <span class="bento-card__label">04</span>
-            <h3>IA Industrielle</h3>
-            <p>MAS · ERP · MLOps · Agentic AI</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+          <p class="hero__kicker reveal">Saif Akkari · AI Engineer</p>
 
-  <!-- DEPLOYMENT -->
-  <section class="section section--deploy" id="deployment">
-    <div class="deploy-bg" aria-hidden="true">
-      <div class="deploy-bg__grid"></div>
-      <div class="deploy-bg__glow"></div>
-    </div>
-    <div class="container deploy-wrap">
-      <div class="deploy-hero reveal">
-        <div class="deploy-hero__header">
-          <p class="section-eyebrow">02 — Déploiement & Cloud</p>
-          <h2 class="deploy-hero__title">
-            De la recherche
-            <span class="deploy-hero__accent">à la production</span>
-          </h2>
-          <p class="deploy-lead">
-            La majorité des profils IA s'arrêtent au notebook.
-            <strong>Moi, je déploie.</strong> Pipelines MLOps complets et
-            <strong>systèmes multi-agents sur le cloud</strong> — une compétence rare à forte valeur marché.
+          <h1 class="hero__title reveal">
+            I design, train and deploy <em>AI systems</em> in production.
+          </h1>
+
+          <ul class="roles reveal" aria-label="Roles">
+            <li><span class="roles__dot roles__dot--ai"></span>AI Engineer</li>
+            <li><span class="roles__dot roles__dot--ml"></span>ML Engineer</li>
+            <li><span class="roles__dot roles__dot--ds"></span>Data Scientist</li>
+          </ul>
+
+          <p class="hero__lead reveal">
+            Master's graduate in Data Science (highest honours). I connect data science, machine learning and
+            generative AI: data preparation and modelling, <strong>LLM, RAG and multi-agent</strong> applications, then
+            production deployment with <strong>FastAPI, Docker, CI/CD and AWS</strong>, driven by a
+            <strong>research mindset</strong> that turns new ideas into working systems.
           </p>
-        </div>
 
-        <div class="deploy-console">
-          <div class="deploy-console__bar">
-            <span class="deploy-console__dot"></span>
-            <span class="deploy-console__dot"></span>
-            <span class="deploy-console__dot"></span>
-            <span class="deploy-console__title">deploy-pipeline.yml</span>
-            <span class="deploy-console__status">running</span>
-          </div>
-          <div class="deploy-console__body">
-            <div class="deploy-log">
-              <span class="deploy-log__time">00:01</span>
-              <span class="deploy-log__tag deploy-log__tag--build">BUILD</span>
-              <span class="deploy-log__msg">MAS orchestrator · compile agents</span>
-              <span class="deploy-log__state deploy-log__state--ok">passed</span>
-            </div>
-            <div class="deploy-log">
-              <span class="deploy-log__time">00:18</span>
-              <span class="deploy-log__tag deploy-log__tag--docker">DOCKER</span>
-              <span class="deploy-log__msg">push image → ghcr.io/saif1005/mas-orchestrator</span>
-              <span class="deploy-log__state deploy-log__state--ok">passed</span>
-            </div>
-            <div class="deploy-log">
-              <span class="deploy-log__time">00:42</span>
-              <span class="deploy-log__tag deploy-log__tag--cicd">CI/CD</span>
-              <span class="deploy-log__msg">GitHub Actions · tests + lint</span>
-              <span class="deploy-log__state deploy-log__state--ok">passed</span>
-            </div>
-            <div class="deploy-log deploy-log--active">
-              <span class="deploy-log__time">01:05</span>
-              <span class="deploy-log__tag deploy-log__tag--cloud">CLOUD</span>
-              <span class="deploy-log__msg">rsync → AWS EC2 · restart MAS services</span>
-              <span class="deploy-log__state deploy-log__state--run">deploying</span>
-            </div>
-            <div class="deploy-log deploy-log--pending">
-              <span class="deploy-log__time">—</span>
-              <span class="deploy-log__tag deploy-log__tag--prod">PROD</span>
-              <span class="deploy-log__msg">monitoring · agents live · ERP sync</span>
-              <span class="deploy-log__state">queued</span>
-            </div>
-          </div>
-          <div class="deploy-console__footer">
-            <div class="deploy-track">
-              <div class="deploy-track__fill"></div>
-              <div class="deploy-track__nodes">
-                <span class="deploy-track__node deploy-track__node--done"><i>01</i>Build</span>
-                <span class="deploy-track__node deploy-track__node--done"><i>02</i>Docker</span>
-                <span class="deploy-track__node deploy-track__node--done"><i>03</i>CI/CD</span>
-                <span class="deploy-track__node deploy-track__node--active"><i>04</i>Cloud</span>
-                <span class="deploy-track__node"><i>05</i>Live</span>
-              </div>
-            </div>
-            <a href="https://github.com/Saif1005?tab=repositories" target="_blank" rel="noopener noreferrer" class="deploy-proof">
-              Voir les pipelines GitHub Actions →
+          <div class="hero__cta reveal">
+            <a href="#projects" class="btn btn--primary">
+              View projects
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="CV_Saif_Akkari.pdf" class="btn btn--ghost" download>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+              Download resume
             </a>
           </div>
+
+          <dl class="hero__facts reveal">
+            <div>
+              <dt>Based in</dt>
+              <dd>Tunisia</dd>
+            </div>
+            <div>
+              <dt>Education</dt>
+              <dd>Master's in Data Science</dd>
+            </div>
+            <div>
+              <dt>Languages</dt>
+              <dd>French · English · Arabic</dd>
+            </div>
+          </dl>
         </div>
+
+        <aside class="hero__visual reveal" aria-label="Profile">
+          <figure class="portrait">
+            <img src="./saif_photo.jpg" alt="Portrait of Saif Akkari" width="896" height="1200" fetchpriority="high">
+            <figcaption class="portrait__caption">
+              <div>
+                <strong>Saif Akkari</strong>
+                <span>AI · ML Engineer · Data Scientist</span>
+              </div>
+              <div class="portrait__links">
+                <a href="https://github.com/Saif1005" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                  <svg viewBox="0 0 24 24" class="fill" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/akkari-saif-3b8811238/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                  <svg viewBox="0 0 24 24" class="fill" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                </a>
+                <a href="mailto:saifakkari.sa@gmail.com" aria-label="Email">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                </a>
+              </div>
+            </figcaption>
+          </figure>
+
+          <div class="float-card float-card--top">
+            <span class="float-card__k">Core stack</span>
+            <span class="float-card__v">Python · PyTorch · LangGraph · FastAPI · Docker · AWS</span>
+          </div>
+          <div class="float-card float-card--bottom">
+            <span class="float-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+            </span>
+            <span>
+              <span class="float-card__k">In production</span>
+              <span class="float-card__v">Multimodal RAG · AWS</span>
+            </span>
+          </div>
+        </aside>
       </div>
 
-      <div class="deploy-cards">
-        <article class="deploy-card deploy-card--hero reveal">
-          <div class="deploy-card__label">Compétence différenciante</div>
-          <h3>Déploiement de systèmes multi-agents sur le cloud</h3>
-          <p>
-            Architecture monorepo, orchestrateur containerisé, agents de décision et intégration ERP
-            déployés en production sur AWS — de l'architecture à l'exploitation.
+      <div class="container">
+        <ul class="kpis reveal" aria-label="Key figures">
+          <li>
+            <span class="kpis__val">Master's</span>
+            <span class="kpis__lbl">in Data Science, highest honours</span>
+          </li>
+          <li>
+            <span class="kpis__val">7/7</span>
+            <span class="kpis__lbl">correct risk levels on the 1000 Genomes cohort</span>
+          </li>
+          <li>
+            <span class="kpis__val">98.6<small>%</small></span>
+            <span class="kpis__lbl">sentences verified after LoRA fine-tuning of BioGPT</span>
+          </li>
+          <li>
+            <span class="kpis__val">R² 0.91</span>
+            <span class="kpis__lbl">LightGBM model served through an API (MLOps pipeline)</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ TECH STRIP ============ -->
+    <div class="strip" aria-label="Tools used in production">
+      <div class="container strip__inner">
+        <span class="strip__label">Daily toolkit</span>
+        <ul class="strip__list">
+          <li>Python</li><li>PyTorch</li><li>Hugging Face</li><li>LangChain</li><li>LangGraph</li>
+          <li>MCP</li><li>FastAPI</li><li>Docker</li><li>GitHub Actions</li><li>MLflow</li><li>AWS</li><li>SQL</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ============ EXPERTISE ============ -->
+    <section class="section" id="expertise">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow"><span>01</span> Expertise</p>
+          <h2 class="section__title">Three disciplines, <em>one value chain.</em></h2>
+          <p class="section__lead">
+            I don't stop at the notebook: I explore the data, build and evaluate models,
+            then ship them as reliable, maintainable services.
           </p>
-          <div class="deploy-card__cols">
-            <ul>
-              <li>Monorepo backend / frontend / deploy</li>
-              <li>Orchestrateur MAS en conteneurs Docker</li>
-              <li>Coordination agentique temps réel sur EC2</li>
+        </header>
+
+        <div class="pillars">
+          <article class="pillar card reveal">
+            <div class="pillar__top">
+              <span class="pillar__icon pillar__icon--ai" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.9L19 9.7l-5.2 1.8L12 16.5l-1.8-5L5 9.7l5.2-1.8z"/><path d="M19 15v4M21 17h-4M5 3v3M6.5 4.5h-3"/></svg>
+              </span>
+              <span class="pillar__num">AI · 01</span>
+            </div>
+            <h3>AI Engineering</h3>
+            <p class="pillar__desc">Reliable LLM applications: RAG, agents and multi-agent systems that are instrumented, evaluated and deployed.</p>
+            <ul class="checklist">
+              <li>RAG and multimodal RAG (text, images, documents)</li>
+              <li>LangChain / LangGraph agents: ReAct, tool calling</li>
+              <li>Multi-agent systems, MCP / FastMCP, A2A protocol</li>
+              <li>Evaluation and continuous improvement with LangSmith</li>
             </ul>
-            <ul>
-              <li>Intégration couche ERP industrielle</li>
-              <li>Communication inter-services via gRPC</li>
-              <li>Scalabilité pour environnements prod</li>
+            <p class="pillar__tools">GPT · Claude · Llama · Mistral · FAISS · ChromaDB · Pinecone</p>
+          </article>
+
+          <article class="pillar card reveal">
+            <div class="pillar__top">
+              <span class="pillar__icon pillar__icon--ml" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
+              </span>
+              <span class="pillar__num">ML · 02</span>
+            </div>
+            <h3>ML Engineering</h3>
+            <p class="pillar__desc">From model to service: training, fine-tuning, experiment tracking, packaging and deployment.</p>
+            <ul class="checklist">
+              <li>PyTorch training and LoRA fine-tuning (BioGPT, Llama)</li>
+              <li>Experiment tracking with MLflow, automated tests</li>
+              <li>Model APIs with FastAPI, Docker containers</li>
+              <li>CI/CD with GitHub Actions and deployment on AWS EC2</li>
             </ul>
-          </div>
-          <div class="tags"><span>MAS</span><span>AWS EC2</span><span>Docker</span><span>gRPC</span><span>Agentic AI</span></div>
-        </article>
+            <p class="pillar__tools">PyTorch · Hugging Face · MLflow · FastAPI · Docker · AWS</p>
+          </article>
 
-        <article class="deploy-card reveal" data-tilt>
-          <span class="deploy-card__num">01</span>
-          <h3>Pipelines MLOps</h3>
-          <p>Fine-tuning LLaMA 2, évaluation automatisée et déploiement de modèles via Airflow et Docker.</p>
-          <div class="tags"><span>Airflow</span><span>Docker</span><span>LLaMA 2</span></div>
-        </article>
-
-        <article class="deploy-card reveal" data-tilt>
-          <span class="deploy-card__num">02</span>
-          <h3>CI/CD & DevOps</h3>
-          <p>GitHub Actions, images GHCR, déploiement automatisé EC2 et pipelines Harness.</p>
-          <div class="tags"><span>GitHub Actions</span><span>GHCR</span><span>Harness</span></div>
-        </article>
-
-        <article class="deploy-card reveal" data-tilt>
-          <span class="deploy-card__num">03</span>
-          <h3>IA Industrielle</h3>
-          <p>Du POC à l'usine — intelligence sous ERP, workflows agentiques en production.</p>
-          <div class="tags"><span>ERP</span><span>Industrial IoT</span><span>Production</span></div>
-        </article>
-      </div>
-
-      <div class="deploy-metrics reveal">
-        <div class="deploy-metric">
-          <span class="deploy-metric__val">End-to-End</span>
-          <span class="deploy-metric__lbl">Research → Production</span>
-        </div>
-        <div class="deploy-metric">
-          <span class="deploy-metric__val">CI/CD</span>
-          <span class="deploy-metric__lbl">Pipelines automatisés</span>
-        </div>
-        <div class="deploy-metric">
-          <span class="deploy-metric__val">AWS</span>
-          <span class="deploy-metric__lbl">Infrastructure cloud</span>
-        </div>
-        <div class="deploy-metric">
-          <span class="deploy-metric__val">MAS</span>
-          <span class="deploy-metric__lbl">Multi-agents déployés</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SKILLS -->
-  <section class="section section--alt" id="skills">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="section-num">03</span>
-        <div>
-          <p class="section-eyebrow">Compétences</p>
-          <h2 class="section-title">Stack technique<br><em>complète</em></h2>
-        </div>
-      </div>
-
-      <div class="skills-bento">
-        <article class="skill-block skill-block--large reveal" data-tilt>
-          <div class="skill-block__head">
-            <span class="skill-block__num">01</span>
-            <h3>Architectures IA</h3>
-          </div>
-          <div class="skill-pills">
-            <span>Centralized MAS</span><span>Agentic AI</span><span>RAG Multimodal</span>
-            <span>LLMs (GPT-4, LLaMA 2)</span><span>Orchestrator Agents</span>
-            <span>LangChain</span><span>Hugging Face</span><span>Federated Learning</span><span>MCP</span>
-          </div>
-        </article>
-
-        <article class="skill-block reveal" data-tilt>
-          <div class="skill-block__head">
-            <span class="skill-block__num">02</span>
-            <h3>Industrie</h3>
-          </div>
-          <div class="skill-pills">
-            <span>ERP Integration</span><span>Production Automation</span>
-            <span>Industrial IoT</span><span>Workflow Optimization</span>
-            <span>Resource Allocation</span>
-          </div>
-        </article>
-
-        <article class="skill-block skill-block--large skill-block--mlops reveal" data-tilt>
-          <div class="skill-block__head">
-            <span class="skill-block__num">03</span>
-            <h3>MLOps & Cloud Deploy</h3>
-            <span class="skill-block__badge">Valeur marché</span>
-          </div>
-          <p class="skill-block__desc">Déploiement de modèles et systèmes multi-agents en production — CI/CD, containerisation et infrastructure cloud.</p>
-          <div class="skill-pills">
-            <span>GitHub Actions</span><span>AWS EC2</span><span>Docker</span><span>GHCR</span>
-            <span>Apache Airflow</span><span>CI/CD</span><span>Harness</span><span>gRPC</span><span>Monorepo</span>
-          </div>
-        </article>
-
-        <article class="skill-block skill-block--wide reveal" data-tilt>
-          <div class="skill-block__head">
-            <span class="skill-block__num">04</span>
+          <article class="pillar card reveal">
+            <div class="pillar__top">
+              <span class="pillar__icon pillar__icon--ds" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M8 17v-5M13 17V7M18 17v-8"/></svg>
+              </span>
+              <span class="pillar__num">DS · 03</span>
+            </div>
             <h3>Data Science</h3>
-          </div>
-          <div class="skill-pills">
-            <span>SQL</span><span>PyTorch</span><span>Scikit-learn</span>
-            <span>Pandas</span><span>ChromaDB</span><span>Tableau</span><span>Vector DBs</span>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section class="section" id="experience">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="section-num">04</span>
-        <div>
-          <p class="section-eyebrow">Expérience</p>
-          <h2 class="section-title">Parcours<br><em>professionnel</em></h2>
+            <p class="pillar__desc">From raw data to decisions: preparation, feature engineering, modelling and rigorous validation.</p>
+            <ul class="checklist">
+              <li>Cleaning and preparing medical, genomic and industrial data</li>
+              <li>Feature engineering, leakage-free cross-validation</li>
+              <li>Tabular and time-series models (XGBoost, LightGBM, LSTM, TFT)</li>
+              <li>SQL, ETL / ELT, Spark, exploratory analysis</li>
+            </ul>
+            <p class="pillar__tools">Pandas · NumPy · scikit-learn · XGBoost · SQL · Spark</p>
+          </article>
         </div>
-      </div>
 
-      <div class="exp-list">
-        <article class="exp-card reveal" data-tilt>
-          <div class="exp-card__side">
-            <time>Nov 2025 — Juil 2026</time>
-            <span class="badge badge--live">En cours</span>
+        <article class="research card reveal">
+          <div class="research__intro">
+            <span class="pillar__icon pillar__icon--research" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/><path d="M11 8v6M8 11h6"/></svg>
+            </span>
+            <div>
+              <p class="research__k">Research mindset</p>
+              <h3>Curious by default, rigorous by method.</h3>
+              <p>I keep up with the state of the art in AI and turn new ideas into working prototypes, with measurable results.</p>
+            </div>
           </div>
-          <div class="exp-card__body">
-            <h3>AI & MAS Engineering Intern</h3>
-            <p class="exp-card__co">Sotipapier Tunisia</p>
-            <ul>
-              <li>Développement d'un <strong>MAS centralisé</strong> pour automatiser les chaînes de production industrielles.</li>
-              <li>Architecture d'une couche d'intégration intelligente sous le système ERP.</li>
-              <li>Coordination agentique pour allocation des ressources et planification en temps réel.</li>
-              <li>Optimisation des workflows via agents de décision automatisée.</li>
-            </ul>
-            <div class="tags"><span>MAS</span><span>ERP</span><span>Agentic AI</span><span>Python</span></div>
-          </div>
-        </article>
-
-        <article class="exp-card reveal" data-tilt>
-          <div class="exp-card__side">
-            <time>Juil — Sep 2025</time>
-          </div>
-          <div class="exp-card__body">
-            <h3>Research Intern</h3>
-            <p class="exp-card__co">REDCAD Laboratory — Sfax</p>
-            <ul>
-              <li>Recherche <strong>Federated Learning</strong> et workflows via <strong>MCP</strong>.</li>
-              <li>Développement de <strong>ActiveAvance</strong> — défense contre le gradient poisoning.</li>
-            </ul>
-            <div class="tags"><span>Federated Learning</span><span>MCP</span><span>Security</span><span>PyTorch</span></div>
-          </div>
-        </article>
-
-        <article class="exp-card reveal" data-tilt>
-          <div class="exp-card__side">
-            <time>Mar — Juil 2025</time>
-          </div>
-          <div class="exp-card__body">
-            <h3>Data Scientist Intern</h3>
-            <p class="exp-card__co">ONRTECHE Tunisia</p>
-            <ul>
-              <li>Agent <strong>RAG Multimodal</strong> pour documentation technique (texte + images).</li>
-              <li>Optimisation retrieval via <strong>ChromaDB</strong> et <strong>GPT-4</strong>.</li>
-            </ul>
-            <div class="tags"><span>RAG</span><span>ChromaDB</span><span>GPT-4</span><span>LangChain</span></div>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section class="section section--alt" id="projects">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="section-num">05</span>
-        <div>
-          <p class="section-eyebrow">Projets</p>
-          <h2 class="section-title">Réalisations<br><em>clés</em></h2>
-        </div>
-      </div>
-
-      <div class="projects-grid">
-        <article class="project reveal project--featured" data-tilt>
-          <div class="project__glow"></div>
-          <span class="project__idx">01</span>
-          <h3>Agentic AI — Workflows Industriels</h3>
-          <p>Architectures dynamiques avec <strong>Orchestrator Agents</strong> pour tâches inter-départementales. Coordination intelligente et allocation de ressources en temps réel sous couche ERP.</p>
-          <ul class="project__points">
-            <li>Architecture MAS centralisée</li>
-            <li>Déploiement cloud AWS + CI/CD</li>
-            <li>Intégration ERP native en production</li>
+          <ul class="research__list">
+            <li><strong>Small reasoning model</strong><span>New SLM architecture inspired by the Hierarchical Reasoning Model (HRM)</span></li>
+            <li><strong>Federated learning</strong><span>REDCAD research internship: ActiveAvance, a defence against gradient poisoning</span></li>
+            <li><strong>Agent interoperability</strong><span>Implementation of the Agent-to-Agent (A2A) protocol</span></li>
+            <li><strong>Verified generation</strong><span>BioGPT output checked sentence by sentence in GermlineIQ</span></li>
           </ul>
-          <div class="tags"><span>MAS</span><span>AWS</span><span>CI/CD</span><span>ERP</span></div>
-        </article>
-
-        <article class="project reveal" data-tilt>
-          <span class="project__idx">02</span>
-          <h3>RAG Multimodal</h3>
-          <p>Retrieval-Augmented Generation texte + imagerie. Embeddings + ChromaDB pour support technique.</p>
-          <div class="tags"><span>RAG</span><span>ChromaDB</span><span>GPT-4</span></div>
-        </article>
-
-        <article class="project reveal" data-tilt>
-          <span class="project__idx">03</span>
-          <h3>Pipeline LLaMA 2</h3>
-          <p>Fine-tuning et évaluation end-to-end via Airflow + Docker. Pipeline MLOps complet.</p>
-          <div class="tags"><span>LLaMA 2</span><span>Airflow</span><span>Docker</span></div>
-        </article>
-
-        <article class="project reveal" data-tilt>
-          <span class="project__idx">04</span>
-          <h3>ActiveAvance</h3>
-          <p>Défense contre gradient poisoning en Federated Learning. Workflows sécurisés via MCP.</p>
-          <div class="tags"><span>Federated Learning</span><span>MCP</span><span>Security</span></div>
         </article>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- EDUCATION -->
-  <section class="section" id="education">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="section-num">06</span>
-        <div>
-          <p class="section-eyebrow">Formation</p>
-          <h2 class="section-title">Parcours<br><em>académique</em></h2>
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow"><span>02</span> Experience</p>
+          <h2 class="section__title">Professional <em>experience.</em></h2>
+          <p class="section__lead">Company, freelance, industry and research: projects carried through to production.</p>
+        </header>
+
+        <ol class="timeline">
+          <li class="job card reveal">
+            <div class="job__meta">
+              <span class="badge">Company</span>
+              <span class="job__time">6 months</span>
+            </div>
+            <div class="job__body">
+              <h3>Generative AI Engineer — Multimodal RAG</h3>
+              <p class="job__org">Onrtech</p>
+              <ul class="job__list">
+                <li>Built an end-to-end <strong>multimodal RAG application</strong> (text, images, documents) on the OpenAI APIs (GPT, vision, embeddings).</li>
+                <li>Designed the <strong>multimodal indexing pipeline</strong>: extraction, embeddings, ChromaDB vector store, semantic search.</li>
+                <li>Served through <strong>FastAPI</strong>, containerised with <strong>Docker</strong> and <strong>deployed to production on AWS</strong>; improved answer quality.</li>
+              </ul>
+              <ul class="tags"><li>OpenAI API</li><li>RAG</li><li>ChromaDB</li><li>FastAPI</li><li>Docker</li><li>AWS</li></ul>
+            </div>
+          </li>
+
+          <li class="job card reveal">
+            <div class="job__meta">
+              <span class="badge">Freelance</span>
+              <span class="job__time">1 year</span>
+            </div>
+            <div class="job__body">
+              <h3>AI &amp; ML Engineer — Multi-agent genomics platform</h3>
+              <p class="job__org">GermlineIQ · Oncology (breast cancer)</p>
+              <ul class="job__list">
+                <li><strong>LangGraph multi-agent</strong> platform (MCP, FastAPI, Next.js) that turns FASTQ / VCF sequencing data into a <strong>clinical risk report</strong>.</li>
+                <li>Processed <strong>medical and genomic data</strong>: GATK4 / NVIDIA Parabricks (GPU) pipeline, ClinVar annotation, quality control and statistics.</li>
+                <li><strong>LoRA fine-tuning of BioGPT</strong> (98.6% of sentences verified); validated on the 1000 Genomes cohort: <strong>7/7 correct risk levels</strong>.</li>
+              </ul>
+              <ul class="tags"><li>LangGraph</li><li>MCP</li><li>BioGPT · LoRA</li><li>GATK / Parabricks</li><li>FastAPI</li><li>Next.js</li></ul>
+              <a class="link" href="https://github.com/Saif1005/genomie-project" target="_blank" rel="noopener noreferrer">
+                View repository
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </li>
+
+          <li class="job card reveal">
+            <div class="job__meta">
+              <span class="badge">Industrial project</span>
+              <span class="job__time">2026</span>
+            </div>
+            <div class="job__body">
+              <h3>AI &amp; ML Engineer — SOMA-I project</h3>
+              <p class="job__org">Sotipapier (industrial group) · Master's final-year project</p>
+              <ul class="job__list">
+                <li><strong>Multi-agent decision-support system</strong> built on LLMs and RAG over company data, orchestrated with LangChain and LangGraph (ReAct, tools, MCP server).</li>
+                <li>Specialised agents (classification, forecasting, production planning, inventory); trained <strong>XLM-R</strong> and <strong>TFT</strong> models; FastAPI API connected to the ERP.</li>
+                <li><strong>Docker, CI/CD with GitHub Actions, deployment on AWS EC2</strong>; continuous evaluation with LangSmith.</li>
+              </ul>
+              <ul class="tags"><li>LangGraph</li><li>RAG</li><li>MCP</li><li>XLM-R</li><li>TFT</li><li>GitHub Actions</li><li>AWS EC2</li></ul>
+            </div>
+          </li>
+
+          <li class="job card reveal">
+            <div class="job__meta">
+              <span class="badge">Research</span>
+              <span class="job__time">3 months</span>
+            </div>
+            <div class="job__body">
+              <h3>Research Intern — Machine Learning</h3>
+              <p class="job__org">REDCAD Laboratory, Sfax</p>
+              <ul class="job__list">
+                <li>Research on <strong>federated learning</strong> and agentic workflows using MCP.</li>
+                <li>Developed <strong>ActiveAvance</strong>, a defence mechanism against gradient poisoning attacks.</li>
+              </ul>
+              <ul class="tags"><li>Federated Learning</li><li>PyTorch</li><li>MCP</li><li>ML Security</li></ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow"><span>03</span> Projects</p>
+          <h2 class="section__title">Selected <em>case studies.</em></h2>
+          <p class="section__lead">Measured, documented and deployable projects. Filter by discipline.</p>
+        </header>
+
+        <div class="filters reveal" role="group" aria-label="Filter projects">
+          <button class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" data-filter="ai" aria-pressed="false">AI Engineering</button>
+          <button class="filter" data-filter="ml" aria-pressed="false">ML Engineering</button>
+          <button class="filter" data-filter="data" aria-pressed="false">Data Science</button>
+        </div>
+
+        <!-- Featured: GermlineIQ -->
+        <article class="case card reveal" data-cat="ai ml data">
+          <div class="case__content">
+            <div class="case__meta">
+              <span class="badge badge--accent">Case study</span>
+              <span class="case__type">Healthcare · Genomics · Multi-agent</span>
+            </div>
+            <h3>GermlineIQ — hereditary breast cancer risk</h3>
+            <p>
+              A platform that turns sequencing data (FASTQ or VCF) into a clinical risk report, running on a local server.
+              A <strong>LangGraph</strong> orchestrator plans the agent chain; the risk level is decided by explicit, versioned
+              rules, never by the LLM. <strong>BioGPT</strong>, fine-tuned with LoRA, writes a commentary that is verified
+              sentence by sentence.
+            </p>
+            <ul class="metrics">
+              <li><strong>7/7</strong><span>correct risk levels (1000 Genomes)</span></li>
+              <li><strong>98.6%</strong><span>sentences verified after fine-tuning</span></li>
+              <li><strong>F1 0.93</strong><span>validated variants on GIAB HG001</span></li>
+              <li><strong>129</strong><span>automated tests</span></li>
+            </ul>
+            <ul class="tags"><li>LangGraph</li><li>MCP</li><li>BioGPT · LoRA</li><li>Mistral · Ollama</li><li>GATK / Parabricks</li><li>FastAPI</li><li>Next.js</li><li>Docker</li></ul>
+            <a class="link" href="https://github.com/Saif1005/genomie-project" target="_blank" rel="noopener noreferrer">
+              Source code on GitHub
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </div>
+
+          <div class="case__visual" aria-label="Agent chain architecture">
+            <div class="flow">
+              <div class="flow__head">
+                <span>orchestrator.langgraph</span>
+                <span class="flow__live">plan ⇄ execute</span>
+              </div>
+              <ol class="flow__steps">
+                <li><span class="flow__n">01</span><span class="flow__t">Input data</span><span class="flow__d">FASTQ · VCF</span></li>
+                <li><span class="flow__n">02</span><span class="flow__t">Variant calling</span><span class="flow__d">GATK4 · Parabricks GPU</span></li>
+                <li><span class="flow__n">03</span><span class="flow__t">Annotation</span><span class="flow__d">ClinVar</span></li>
+                <li><span class="flow__n">04</span><span class="flow__t">QC &amp; statistics</span><span class="flow__d">coverage · quality</span></li>
+                <li><span class="flow__n">05</span><span class="flow__t">Risk</span><span class="flow__d">versioned rules</span></li>
+                <li class="is-final"><span class="flow__n">06</span><span class="flow__t">Clinical report</span><span class="flow__d">verified BioGPT</span></li>
+              </ol>
+            </div>
+          </div>
+        </article>
+
+        <!-- Featured: SOMA-I -->
+        <article class="case case--reverse card reveal" data-cat="ai ml data">
+          <div class="case__content">
+            <div class="case__meta">
+              <span class="badge badge--accent">Case study</span>
+              <span class="case__type">Industry · Decision support</span>
+            </div>
+            <h3>SOMA-I — industrial multi-agent system</h3>
+            <p>
+              A decision-support assistant for an industrial group (Sotipapier): an LLM orchestrator using
+              <strong>ReAct</strong> reasoning routes requests to specialised agents exposed through <strong>MCP</strong>,
+              with RAG over company data and an ERP connection. Business models (<strong>XLM-R</strong> for classification,
+              <strong>TFT</strong> for forecasting) are trained offline and shipped as Docker images.
+            </p>
+            <ul class="metrics metrics--3">
+              <li><strong>6</strong><span>specialised agents</span></li>
+              <li><strong>CI/CD</strong><span>GitHub Actions → AWS EC2</span></li>
+              <li><strong>ERP</strong><span>SQL Server integration</span></li>
+            </ul>
+            <ul class="tags"><li>LangChain</li><li>LangGraph</li><li>MCP</li><li>RAG</li><li>XLM-R</li><li>TFT</li><li>FastAPI</li><li>React</li><li>LangSmith</li></ul>
+            <a class="link" href="https://github.com/Saif1005/harnes_back-end_pfe" target="_blank" rel="noopener noreferrer">
+              Source code on GitHub
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </div>
+
+          <div class="case__visual" aria-label="SOMA-I architecture">
+            <div class="arch">
+              <div class="arch__row">
+                <div class="arch__node arch__node--muted">React interface</div>
+              </div>
+              <div class="arch__line" aria-hidden="true"></div>
+              <div class="arch__row">
+                <div class="arch__node arch__node--core">
+                  <span class="arch__label">LLM orchestrator</span>
+                  <span class="arch__sub">LangGraph · ReAct · RAG · memory</span>
+                </div>
+              </div>
+              <div class="arch__line" aria-hidden="true"></div>
+              <div class="arch__agents">
+                <span>Classification</span><span>Forecasting</span><span>Planning</span>
+                <span>Inventory</span><span>Recipes</span><span>Market watch</span>
+              </div>
+              <div class="arch__line" aria-hidden="true"></div>
+              <div class="arch__row arch__row--split">
+                <div class="arch__node arch__node--muted">MCP server</div>
+                <div class="arch__node arch__node--muted">ERP · SQL Server</div>
+                <div class="arch__node arch__node--muted">AWS EC2</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="projects-grid">
+          <article class="project card reveal" data-cat="ml data">
+            <div class="project__head">
+              <span class="project__cat">MLOps · Time series</span>
+              <a class="project__link" href="https://github.com/Saif1005/AirQuality_Project" target="_blank" rel="noopener noreferrer" aria-label="Air Quality on GitHub">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+            </div>
+            <h3>Air Quality — end-to-end MLOps pipeline</h3>
+            <p>Multi-output pollutant prediction from sensor data. 76 engineered features, 7 models compared, MLflow tracking, leakage-free chronological validation, then a containerised FastAPI service.</p>
+            <ul class="mini-metrics"><li><strong>R² 0.91</strong> LightGBM</li><li><strong>7</strong> models</li><li><strong>76</strong> features</li></ul>
+            <ul class="tags"><li>PyTorch</li><li>LightGBM</li><li>XGBoost</li><li>MLflow</li><li>FastAPI</li><li>Docker</li></ul>
+          </article>
+
+          <article class="project card reveal" data-cat="ai ml">
+            <div class="project__head">
+              <span class="project__cat">Generative AI · Production</span>
+            </div>
+            <h3>Multimodal RAG for technical documentation</h3>
+            <p>An assistant that searches text, images and documents: multimodal indexing, embeddings, vector store and semantic search, served with FastAPI and deployed on AWS at Onrtech.</p>
+            <ul class="tags"><li>OpenAI API</li><li>Vision</li><li>ChromaDB</li><li>FastAPI</li><li>Docker</li><li>AWS</li></ul>
+          </article>
+
+          <article class="project card reveal" data-cat="ai">
+            <div class="project__head">
+              <span class="project__cat">Agents · Interoperability</span>
+            </div>
+            <h3>Agent-to-Agent communication (A2A)</h3>
+            <p>Implementation of the Agent-to-Agent protocol so that heterogeneous AI agents can discover each other and delegate tasks.</p>
+            <ul class="tags"><li>A2A</li><li>Multi-agent</li><li>Python</li></ul>
+          </article>
+
+          <article class="project card reveal" data-cat="ai ml">
+            <div class="project__head">
+              <span class="project__cat">Research · Models</span>
+            </div>
+            <h3>Small reasoning model (SLM)</h3>
+            <p>Design of a new small reasoning model architecture, inspired by the Hierarchical Reasoning Model (HRM).</p>
+            <ul class="tags"><li>PyTorch</li><li>Deep Learning</li><li>Reasoning</li></ul>
+          </article>
+
+          <article class="project card reveal" data-cat="ml">
+            <div class="project__head">
+              <span class="project__cat">Research · ML security</span>
+            </div>
+            <h3>ActiveAvance — secure federated learning</h3>
+            <p>A defence mechanism against gradient poisoning in federated learning, developed at the REDCAD laboratory, with workflows orchestrated through MCP.</p>
+            <ul class="tags"><li>Federated Learning</li><li>PyTorch</li><li>MCP</li></ul>
+          </article>
+
+          <article class="project card reveal" data-cat="ml data">
+            <div class="project__head">
+              <span class="project__cat">Computer vision</span>
+              <a class="project__link" href="https://github.com/Saif1005/emotion-detector-cnn" target="_blank" rel="noopener noreferrer" aria-label="Emotion detection on GitHub">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+            </div>
+            <h3>Real-time emotion detection</h3>
+            <p>Face detection with YOLOv8, then classification of 7 emotions by a trained CNN on a live webcam stream, with automatic alerts.</p>
+            <ul class="tags"><li>YOLOv8</li><li>CNN</li><li>Deep Learning</li><li>Python</li></ul>
+          </article>
+        </div>
+
+        <p class="more reveal">
+          <a class="link" href="https://github.com/Saif1005?tab=repositories" target="_blank" rel="noopener noreferrer">
+            All repositories on GitHub
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ METHOD ============ -->
+    <section class="section section--alt" id="method">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow"><span>04</span> Method</p>
+          <h2 class="section__title">From business need <em>to production.</em></h2>
+          <p class="section__lead">An engineering approach: measure before claiming, automate what repeats, ship what can be maintained.</p>
+        </header>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__n">01</span>
+            <h3>Frame</h3>
+            <p>Business need, available data, constraints and success metrics.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__n">02</span>
+            <h3>Prepare</h3>
+            <p>Collection, cleaning, feature engineering and reproducible ETL / ELT pipelines.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__n">03</span>
+            <h3>Model</h3>
+            <p>Baselines first, then ML, deep learning, LLMs, RAG or agents depending on the problem.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__n">04</span>
+            <h3>Evaluate</h3>
+            <p>Leakage-free validation, MLflow, LangSmith, tests and automated checks.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__n">05</span>
+            <h3>Deploy</h3>
+            <p>FastAPI, Docker, CI/CD with GitHub Actions, AWS; monitoring and continuous improvement.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ STACK ============ -->
+    <section class="section" id="stack">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow"><span>05</span> Stack</p>
+          <h2 class="section__title">Technical <em>skills.</em></h2>
+        </header>
+
+        <div class="stack">
+          <div class="stack__group card reveal">
+            <h3>LLMs &amp; generative AI</h3>
+            <ul class="chips"><li>GPT (OpenAI API)</li><li>Claude (Anthropic API)</li><li>Llama</li><li>Mistral</li><li>BioGPT</li><li>Hugging Face</li><li>Prompt engineering</li><li>Ollama</li></ul>
+          </div>
+          <div class="stack__group card reveal">
+            <h3>RAG &amp; agents</h3>
+            <ul class="chips"><li>RAG</li><li>Multimodal RAG</li><li>LangChain</li><li>LangGraph</li><li>MCP / FastMCP</li><li>A2A</li><li>Tool calling</li><li>LangSmith</li></ul>
+          </div>
+          <div class="stack__group card reveal">
+            <h3>Machine &amp; deep learning</h3>
+            <ul class="chips"><li>PyTorch</li><li>scikit-learn</li><li>XGBoost</li><li>LightGBM</li><li>LSTM</li><li>Transformers</li><li>TFT</li><li>LoRA fine-tuning</li><li>Federated Learning</li></ul>
+          </div>
+          <div class="stack__group card reveal">
+            <h3>MLOps &amp; cloud</h3>
+            <ul class="chips"><li>FastAPI</li><li>Docker</li><li>GitHub Actions</li><li>MLflow</li><li>Airflow</li><li>AWS EC2 · S3</li><li>Google BigQuery</li><li>Linux</li><li>pytest</li></ul>
+          </div>
+          <div class="stack__group card reveal">
+            <h3>Data</h3>
+            <ul class="chips"><li>SQL</li><li>Pandas</li><li>NumPy</li><li>PostgreSQL</li><li>MySQL</li><li>SQL Server</li><li>MongoDB</li><li>Spark</li><li>Hadoop</li><li>ETL / ELT</li></ul>
+          </div>
+          <div class="stack__group card reveal">
+            <h3>Vector search &amp; languages</h3>
+            <ul class="chips"><li>FAISS</li><li>ChromaDB</li><li>Pinecone</li><li>Embeddings</li><li>Python</li><li>TypeScript</li><li>Java</li><li>C++</li></ul>
+          </div>
         </div>
       </div>
+    </section>
 
-      <div class="edu-grid">
-        <article class="edu-card reveal" data-tilt>
-          <div class="edu-card__top">
-            <time>Sep 2024 — Présent</time>
-            <span class="badge badge--live">En cours</span>
-          </div>
-          <h3>Master Data Science</h3>
-          <p class="edu-card__school">ISIMM — Monastir</p>
-          <p>ML, Deep Learning, déploiement IA en production.</p>
-        </article>
-        <article class="edu-card reveal" data-tilt>
-          <div class="edu-card__top">
-            <time>2021 — 2024</time>
-          </div>
-          <h3>Licence Mathématiques Appliquées</h3>
-          <p class="edu-card__school">ISIMM — Monastir</p>
-          <p>Mathématiques appliquées, algorithmique, modélisation.</p>
-        </article>
-      </div>
+    <!-- ============ EDUCATION ============ -->
+    <section class="section section--alt" id="education">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow"><span>06</span> Education</p>
+          <h2 class="section__title">Education <em>&amp; languages.</em></h2>
+        </header>
 
-      <div class="lang-block reveal">
-        <h3>Langues</h3>
-        <div class="lang-rows">
-          <div class="lang-row">
-            <span>Arabe</span>
-            <div class="lang-bar"><div class="lang-fill" data-level="100"></div></div>
-            <span>Natif</span>
-          </div>
-          <div class="lang-row">
-            <span>Français</span>
-            <div class="lang-bar"><div class="lang-fill" data-level="95"></div></div>
-            <span>Courant</span>
-          </div>
-          <div class="lang-row">
-            <span>Anglais</span>
-            <div class="lang-bar"><div class="lang-fill" data-level="85"></div></div>
-            <span>Professionnel</span>
+        <div class="edu">
+          <article class="edu__card card reveal">
+            <div class="edu__top">
+              <span class="badge badge--accent">Highest honours</span>
+              <span class="edu__year">2026</span>
+            </div>
+            <h3>Professional Master's in Data Science</h3>
+            <p class="edu__school">ISIMM — Higher Institute of Computer Science and Mathematics of Monastir</p>
+            <p>5-year degree. Machine learning, deep learning and production deployment of AI solutions. Final-year project: SOMA-I at Sotipapier.</p>
+          </article>
+          <article class="edu__card card reveal">
+            <div class="edu__top">
+              <span class="badge">Bachelor's</span>
+              <span class="edu__year">2024</span>
+            </div>
+            <h3>Applied Bachelor's in Mathematics</h3>
+            <p class="edu__school">ISIMM — Monastir</p>
+            <p>Applied mathematics, statistics, algorithms and modelling: the foundations of data science.</p>
+          </article>
+
+          <div class="edu__side">
+            <div class="card info reveal">
+              <h3>Languages</h3>
+              <dl class="langs">
+                <div><dt>French</dt><dd>Fluent, spoken and written</dd></div>
+                <div><dt>English</dt><dd>B2, professional</dd></div>
+                <div><dt>Arabic</dt><dd>Native</dd></div>
+              </dl>
+            </div>
+            <div class="card info reveal">
+              <h3>Strengths</h3>
+              <ul class="chips chips--soft"><li>Research mindset</li><li>Innovation</li><li>Autonomy</li><li>Rigour</li><li>Analytical thinking</li><li>Team player</li></ul>
+            </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- CONTACT -->
-  <section class="section section--contact" id="contact">
-    <div class="container">
-      <div class="contact-wrap reveal">
-        <div class="contact-text">
-          <p class="section-eyebrow">Contact</p>
-          <h2 class="contact-title">Construisons<br>quelque chose<br><em>d'intelligent.</em></h2>
-          <p>Projet IA industrielle, déploiement MAS ou expertise MLOps — discutons-en.</p>
-        </div>
-        <div class="contact-links">
-          <a href="mailto:saifakkari.sa@gmail.com" class="contact-item">
-            <span class="contact-item__label">Email</span>
-            <span class="contact-item__val">saifakkari.sa@gmail.com</span>
-          </a>
-          <a href="tel:+21625265458" class="contact-item">
-            <span class="contact-item__label">Téléphone</span>
-            <span class="contact-item__val">+216 25 265 458</span>
-          </a>
-          <a href="https://www.linkedin.com/in/akkari-saif-3b8811238/" target="_blank" rel="noopener noreferrer" class="contact-item">
-            <span class="contact-item__label">LinkedIn</span>
-            <span class="contact-item__val">akkari-saif-3b8811238</span>
-          </a>
-          <a href="https://github.com/Saif1005" target="_blank" rel="noopener noreferrer" class="contact-item">
-            <span class="contact-item__label">GitHub</span>
-            <span class="contact-item__val">Saif1005</span>
-          </a>
-          <a href="laste_version_resume_pro-1-1.pdf" class="contact-item contact-item--cta" download>
-            <span class="contact-item__label">CV</span>
-            <span class="contact-item__val">Télécharger le PDF →</span>
-          </a>
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact__card reveal">
+          <div class="contact__glow" aria-hidden="true"></div>
+          <div class="contact__text">
+            <p class="eyebrow"><span>07</span> Contact</p>
+            <h2 class="contact__title">Hiring for AI, ML or data? <em>Let's talk.</em></h2>
+            <p>I'm open to AI Engineer, ML Engineer and Data Scientist roles. Reach me by email or on LinkedIn.</p>
+            <div class="contact__cta">
+              <a href="mailto:saifakkari.sa@gmail.com" class="btn btn--primary">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                Send an email
+              </a>
+              <button class="btn btn--ghost" id="copyEmail" data-email="saifakkari.sa@gmail.com">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>
+                <span>Copy address</span>
+              </button>
+            </div>
+          </div>
+
+          <ul class="contact__list">
+            <li>
+              <a href="mailto:saifakkari.sa@gmail.com">
+                <span class="contact__k">Email</span>
+                <span class="contact__v">saifakkari.sa@gmail.com</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/akkari-saif-3b8811238/" target="_blank" rel="noopener noreferrer">
+                <span class="contact__k">LinkedIn</span>
+                <span class="contact__v">akkari-saif-3b8811238</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/Saif1005" target="_blank" rel="noopener noreferrer">
+                <span class="contact__k">GitHub</span>
+                <span class="contact__v">Saif1005</span>
+              </a>
+            </li>
+            <li>
+              <a href="tel:+21625265458">
+                <span class="contact__k">Phone</span>
+                <span class="contact__v">+216 25 265 458</span>
+              </a>
+            </li>
+            <li>
+              <a href="CV_Saif_Akkari.pdf" download>
+                <span class="contact__k">Resume</span>
+                <span class="contact__v">Download the PDF</span>
+              </a>
+            </li>
+          </ul>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
   </main>
 
   <footer class="footer">
     <div class="container footer__inner">
-      <p>© 2026 Saif Akkari</p>
-      <p class="footer__tag">Research → Deploy → Production</p>
-      <a href="#hero">↑</a>
+      <div class="footer__brand">
+        <span class="brand__mark brand__mark--sm">SA</span>
+        <span>Saif Akkari — AI Engineer · ML Engineer · Data Scientist</span>
+      </div>
+      <p class="footer__copy">© <span id="year">2026</span> Saif Akkari</p>
+      <a href="#top" class="footer__top">Back to top ↑</a>
     </div>
   </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="./js/main.js" defer></script>
 </body>

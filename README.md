@@ -1,65 +1,47 @@
 # Saif Akkari — Portfolio
 
-Portfolio professionnel de **Saif Akkari**, AI Deployment Strategist & Data Scientist.
+Portfolio of **Saif Akkari**: AI Engineer · ML Engineer · Data Scientist.
 
-🔗 **Site live :** [saif1005.github.io/portfolio_saif](https://saif1005.github.io/portfolio_saif) *(après déploiement)*
+**Live site:** [saif1005.github.io/portfolio_saif](https://saif1005.github.io/portfolio_saif)
 
-## Contenu
+## Content
 
-- Profil & résumé professionnel
-- Compétences techniques complètes (IA, MLOps, Data Science, Industrie)
-- Expériences professionnelles détaillées
-- Projets clés avec technologies
-- Formation & langues
-- Contact & liens sociaux
-
-## Déploiement sur GitHub Pages
-
-### 1. Créer le dépôt GitHub
-
-```bash
-cd portfolio_saif
-git init
-git add .
-git commit -m "Portfolio professionnel — Saif Akkari"
-git branch -M main
-git remote add origin https://github.com/Saif1005/portfolio_saif.git
-git push -u origin main
-```
-
-### 2. Activer GitHub Pages
-
-1. Allez sur **Settings** → **Pages** dans votre dépôt GitHub
-2. Sous **Source**, sélectionnez **Deploy from a branch**
-3. Choisissez la branche **main** et le dossier **/ (root)**
-4. Cliquez **Save**
-
-Votre site sera accessible à : `https://saif1005.github.io/portfolio_saif/`
-
-### 3. Domaine personnalisé (optionnel)
-
-Ajoutez un fichier `CNAME` à la racine avec votre domaine, puis configurez les DNS chez votre registrar.
+- Hero: positioning, key figures, downloadable resume
+- Expertise: AI Engineering, ML Engineering, Data Science, research mindset
+- Experience: Onrtech, GermlineIQ (freelance), SOMA-I (Sotipapier), REDCAD
+- Projects: case studies (GermlineIQ, SOMA-I) and projects filterable by discipline
+- Method, tech stack, education, languages, contact
 
 ## Structure
 
 ```
 portfolio_saif/
-├── index.html          # Page principale
-├── css/
-│   └── styles.css      # Styles
-├── js/
-│   └── main.js         # Animations & interactions
-├── laste_version_resume_pro-1-1.pdf
-└── README.md
+├── index.html            # Single page
+├── css/styles.css        # Design system (dark theme, Geist / Instrument Serif)
+├── js/main.js            # Navigation, scroll reveal, project filters, copy email
+├── CV_Saif_Akkari.pdf    # Resume (generated from cv/cv.html)
+├── cv/
+│   ├── cv.html           # Resume source (A4, one page)
+│   └── fonts/            # Inter (static TTF, embedded in the PDF)
+└── saif_photo.jpg
 ```
 
-## Technologies
+## Resume
 
-- HTML5 sémantique
-- CSS3 (variables, grid, animations)
-- JavaScript vanilla (Intersection Observer, typing effect)
-- GitHub Pages (hébergement gratuit)
+The PDF is generated from `cv/cv.html` with headless Chrome / Chromium:
 
-## Licence
+```bash
+chromium --headless=new --no-pdf-header-footer \
+  --print-to-pdf=CV_Saif_Akkari.pdf cv/cv.html
+```
 
-© 2026 Saif Akkari. Tous droits réservés.
+Check that the PDF still fits on one page after each change.
+
+## Deployment
+
+GitHub Pages: **Settings → Pages → Deploy from a branch → `main` / root**.
+No build step: plain HTML, CSS and JavaScript.
+
+## License
+
+© 2026 Saif Akkari. All rights reserved.

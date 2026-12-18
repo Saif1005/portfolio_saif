@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Resume — Saif Akkari — AI Engineer · ML Engineer · Data Scientist</title>
+<!-- Source of ../CV_Saif_Akkari.pdf. To regenerate, see the "CV" section of the README. -->
+<style>
+  @font-face { font-family: 'Inter'; font-weight: 400; font-style: normal; src: url('fonts/Inter-400.ttf') format('truetype'); }
+  @font-face { font-family: 'Inter'; font-weight: 400; font-style: italic; src: url('fonts/Inter-400-italic.ttf') format('truetype'); }
+  @font-face { font-family: 'Inter'; font-weight: 500; font-style: normal; src: url('fonts/Inter-500.ttf') format('truetype'); }
+  @font-face { font-family: 'Inter'; font-weight: 600; font-style: normal; src: url('fonts/Inter-600.ttf') format('truetype'); }
+  @font-face { font-family: 'Inter'; font-weight: 700; font-style: normal; src: url('fonts/Inter-700.ttf') format('truetype'); }
+  @font-face { font-family: 'Inter'; font-weight: 800; font-style: normal; src: url('fonts/Inter-800.ttf') format('truetype'); }
+
+  @page { size: A4; margin: 0; }
+  :root {
+    --ink: #0f172a;
+    --text: #1e293b;
+    --muted: #475569;
+    --soft: #64748b;
+    --line: #e2e8f0;
+    --accent: #1d4ed8;
+    --accent-soft: #eef3ff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    color: var(--text);
+    font-size: 8.4pt;
+    line-height: 1.4;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page {
+    width: 210mm;
+    height: 297mm;
+    padding: 10.5mm 13mm 8mm;
+    overflow: hidden;
+    position: relative;
+  }
+  .page::before {
+    content: "";
+    position: absolute; top: 0; left: 0; right: 0;
+    height: 2mm;
+    background: linear-gradient(90deg, #1d4ed8, #0ea5e9);
+  }
+  a { color: inherit; text-decoration: none; }
+  strong { font-weight: 600; color: var(--ink); }
+
+  /* Header */
+  header {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 8mm;
+    align-items: center;
+    padding-bottom: 3mm;
+    border-bottom: 1px solid var(--line);
+  }
+  h1 {
+    font-size: 22pt;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    line-height: 1;
+  }
+  .headline {
+    margin-top: 1.8mm;
+    font-size: 11.2pt;
+    font-weight: 700;
+    color: var(--accent);
+  }
+  .headline .sep { color: #93c5fd; font-weight: 500; padding: 0 1.1mm; }
+  .tagline { margin-top: 1mm; font-size: 8.3pt; color: var(--muted); }
+  .contact { display: grid; gap: 0.9mm; font-size: 7.9pt; }
+  .contact div { display: flex; align-items: center; gap: 1.8mm; white-space: nowrap; }
+  .contact svg { width: 3mm; height: 3mm; flex: none; color: var(--accent); }
+
+  /* Sections */
+  section { margin-top: 2.7mm; }
+  h2 {
+    display: flex; align-items: center; gap: 2.5mm;
+    font-size: 8.1pt;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 1.5mm;
+  }
+  h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
+  /* Skills table */
+  .skills { display: grid; grid-template-columns: 31mm 1fr; border: 1px solid var(--line); border-radius: 1.5mm; overflow: hidden; }
+  .skills dt, .skills dd { padding: 1.1mm 2.6mm; border-top: 1px solid var(--line); }
+  .skills dt:first-of-type, .skills dt:first-of-type + dd { border-top: 0; }
+  .skills dt {
+    font-weight: 700; color: var(--accent); background: var(--accent-soft);
+    font-size: 8pt; display: flex; flex-direction: column; justify-content: center;
+  }
+  .skills dt small { font-weight: 500; color: var(--soft); font-size: 6.6pt; letter-spacing: 0; }
+  .skills dd { font-size: 8pt; display: flex; align-items: center; }
+
+  /* Experience */
+  .job { margin-bottom: 2.1mm; }
+  .job:last-child { margin-bottom: 0; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
+  .job h3 { font-size: 9pt; font-weight: 700; color: var(--ink); }
+  .job h3 .org { color: var(--accent); font-weight: 600; }
+  .job h3 .dot { color: #94a3b8; font-weight: 400; padding: 0 1.1mm; }
+  .when { font-size: 7.8pt; color: var(--soft); white-space: nowrap; font-weight: 500; }
+  .ctx { font-size: 7.6pt; color: var(--soft); font-style: italic; }
+  .job ul { margin-top: 0.6mm; padding-left: 3.6mm; display: grid; gap: 0.35mm; }
+  .job li::marker { color: var(--accent); }
+
+  /* Projects */
+  .projects { display: grid; gap: 1mm; }
+  .projects p b { color: var(--ink); font-weight: 600; }
+
+  /* Bottom grid */
+  .bottom { display: grid; grid-template-columns: 1.4fr 1fr 1.1fr; gap: 6mm; }
+  .edu { margin-bottom: 1.1mm; }
+  .edu-head { display: flex; justify-content: space-between; gap: 2mm; }
+  .edu b { font-weight: 700; color: var(--ink); }
+  .edu .school { color: var(--soft); font-size: 7.7pt; }
+  .kv { display: grid; gap: 0.5mm; }
+  .kv b { font-weight: 600; color: var(--ink); }
+  .chips { display: flex; flex-wrap: wrap; gap: 1mm; }
+  .chips span {
+    font-size: 7.2pt; font-weight: 500; color: #1e3a8a;
+    background: var(--accent-soft); border-radius: 1mm; padding: 0.35mm 1.6mm;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <div>
+      <h1>SAIF AKKARI</h1>
+      <p class="headline">AI Engineer<span class="sep">·</span>ML Engineer<span class="sep">·</span>Data Scientist</p>
+      <p class="tagline">LLMs &amp; agents · RAG · Machine Learning · MLOps · AWS Cloud</p>
+    </div>
+    <div class="contact">
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:saifakkari.sa@gmail.com">saifakkari.sa@gmail.com</a></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg><a href="tel:+21625265458">+216 25 265 458</a><span style="color:#94a3b8">·</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Tunisia</div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg><a href="https://www.linkedin.com/in/akkari-saif-3b8811238/">linkedin.com/in/akkari-saif-3b8811238</a></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg><a href="https://github.com/Saif1005">github.com/Saif1005</a></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><a href="https://saif1005.github.io/portfolio_saif">saif1005.github.io/portfolio_saif</a></div>
+    </div>
+  </header>
+
+  <section>
+    <h2>Profile</h2>
+    <p>
+      AI engineer with a <strong>Master's degree in Data Science (5-year degree, highest honours)</strong>. I cover the full
+      AI lifecycle: <strong>data and modelling</strong> (machine learning, deep learning, time series),
+      <strong>LLM applications</strong> (RAG, LangGraph agents and multi-agent systems, MCP) and <strong>production
+      deployment</strong> (FastAPI, Docker, CI/CD, AWS) with evaluation and monitoring (MLflow, LangSmith). Experience in
+      a company, as a freelancer, in industry and in a research lab. <strong>Strong research mindset</strong>: I follow
+      the state of the art and turn new ideas into working prototypes. Autonomous, rigorous, team player.
+    </p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>AI Engineering<small>LLMs, RAG &amp; agents</small></dt>
+      <dd>GPT, Claude, Llama, Mistral, BioGPT · RAG and multimodal RAG, embeddings · LangChain, LangGraph (ReAct, tool calling) · multi-agent systems, MCP / FastMCP, A2A · FAISS, ChromaDB, Pinecone · prompt engineering, LangSmith evaluation, Ollama</dd>
+      <dt>ML Engineering<small>Training &amp; MLOps</small></dt>
+      <dd>PyTorch, Hugging Face, LoRA fine-tuning · FastAPI, Pydantic, REST APIs · Docker, CI/CD with GitHub Actions · MLflow, Airflow, pytest · AWS (EC2, S3), Google Cloud (BigQuery) · Git, Linux, GPU</dd>
+      <dt>Data Science<small>Data &amp; modelling</small></dt>
+      <dd>Pandas, NumPy, scikit-learn, XGBoost, LightGBM · time series (LSTM, Transformer, TFT) · feature engineering, cross-validation, evaluation metrics · PostgreSQL, MySQL, SQL Server, MongoDB · Spark, Hadoop, ETL / ELT</dd>
+      <dt>Languages<small>&amp; front-end</small></dt>
+      <dd>Python (advanced), SQL, TypeScript / JavaScript, Java, C++ · Next.js, React</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Professional experience</h2>
+
+    <div class="job">
+      <div class="job-head">
+        <h3>Generative AI Engineer — Multimodal RAG<span class="dot">·</span><span class="org">Onrtech</span></h3>
+        <span class="when">6 months</span>
+      </div>
+      <ul>
+        <li>Built an end-to-end <strong>multimodal RAG application</strong> (text, images, documents) on the OpenAI APIs (GPT, vision, embeddings).</li>
+        <li>Designed the <strong>multimodal indexing pipeline</strong>: extraction, embeddings, vector store (ChromaDB) and semantic search.</li>
+        <li>Served through a <strong>FastAPI</strong> API, containerised with <strong>Docker</strong> and <strong>deployed to production on AWS</strong>; improved answer quality.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <h3>AI &amp; ML Engineer — Freelance<span class="dot">·</span><span class="org">GermlineIQ, multi-agent genomics platform</span></h3>
+        <span class="when">1 year</span>
+      </div>
+      <p class="ctx">Oncology — hereditary breast cancer risk · github.com/Saif1005/genomie-project</p>
+      <ul>
+        <li>Designed a <strong>multi-agent platform</strong> (LangGraph, MCP, FastAPI, Next.js) that turns sequencing data (FASTQ / VCF) into a <strong>clinical risk report</strong>.</li>
+        <li>Processed <strong>medical and genomic data</strong>: GATK4 / NVIDIA Parabricks (GPU) pipeline, ClinVar annotation, quality control and statistics; identification of pathogenic variants.</li>
+        <li><strong>LoRA fine-tuning of BioGPT</strong>: 98.6% of generated sentences verified, versus 0% for the base model. Validated on the 1000 Genomes cohort: <strong>7/7 correct risk levels</strong>; 129 automated tests.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <h3>AI &amp; ML Engineer — SOMA-I project<span class="dot">·</span><span class="org">Sotipapier (industrial group)</span></h3>
+        <span class="when">2026</span>
+      </div>
+      <p class="ctx">Final-year professional project, Master's in Data Science, ISIMM</p>
+      <ul>
+        <li>Designed <strong>SOMA-I</strong>, an industrial decision-support multi-agent system built on <strong>LLMs and RAG</strong>, orchestrated with <strong>LangChain and LangGraph</strong> (ReAct, tool and API calls, MCP server).</li>
+        <li>Specialised agents (classification, forecasting, production planning, inventory); trained <strong>XLM-R</strong> (classification) and <strong>TFT</strong> (time-series forecasting) models; FastAPI API connected to the ERP.</li>
+        <li><strong>Docker, CI/CD with GitHub Actions and deployment on AWS EC2</strong>; continuous evaluation and improvement with LangSmith.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <h3>Research Intern — Machine Learning<span class="dot">·</span><span class="org">REDCAD Laboratory, Sfax</span></h3>
+        <span class="when">3 months</span>
+      </div>
+      <ul>
+        <li>Research on <strong>federated learning</strong> and agentic workflows using MCP; developed <strong>ActiveAvance</strong>, a defence against gradient poisoning attacks (PyTorch).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Research &amp; projects</h2>
+    <div class="projects">
+      <p><b>Air Quality — end-to-end MLOps pipeline.</b> Multi-output pollutant prediction: 76 engineered features, 7 models compared (linear, XGBoost, LightGBM, LSTM, Transformer), MLflow tracking, leakage-free time-series validation; LightGBM (R² 0.91) served with FastAPI + Docker.</p>
+      <p><b>Research &amp; innovation.</b> Design of a new <b>small reasoning model (SLM)</b> architecture inspired by HRM; implementation of the <b>Agent-to-Agent (A2A)</b> protocol to make heterogeneous agents collaborate; continuous technology watch on LLMs and agents; real-time emotion detection (YOLOv8 + CNN).</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="bottom">
+      <div>
+        <h2>Education</h2>
+        <div class="edu">
+          <div class="edu-head"><b>Professional Master's in Data Science</b><span class="when">2026</span></div>
+          <p class="school">5-year degree · ISIMM, Monastir · Highest honours</p>
+        </div>
+        <div class="edu">
+          <div class="edu-head"><b>Applied Bachelor's in Mathematics</b><span class="when">2024</span></div>
+          <p class="school">ISIMM, Monastir</p>
+        </div>
+      </div>
+      <div>
+        <h2>Languages</h2>
+        <div class="kv">
+          <p><b>French</b> — fluent</p>
+          <p><b>English</b> — B2 (professional)</p>
+          <p><b>Arabic</b> — native</p>
+        </div>
+      </div>
+      <div>
+        <h2>Strengths</h2>
+        <div class="chips">
+          <span>Research mindset</span><span>Innovation</span><span>Autonomy</span>
+          <span>Rigour</span><span>Analytical thinking</span><span>Team player</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
